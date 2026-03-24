@@ -14,16 +14,16 @@ cp -r claude-skills/* ~/.claude/skills/
 
 That's it — skills are available immediately in your next Claude Code session.
 
-### Optional: Auto-trigger skills
+### Optional: Auto-trigger skills with CLAUDE.md
 
-By default, skills only activate when you invoke them with `/skill-name`. To have Claude automatically use relevant skills based on your task, add this to `~/.claude/CLAUDE.md`:
+A `CLAUDE.md` file is included in this repo. It configures Claude to automatically use relevant skills based on your task instead of requiring manual `/skill-name` invocation.
 
-```markdown
-## Auto-use Skills
-
-When working on any task, proactively check if any of your installed skills match the task at hand.
-If a skill is relevant, invoke it using the Skill tool WITHOUT waiting for the user to ask.
+```bash
+# Copy the CLAUDE.md to your Claude Code config
+cp claude-skills/CLAUDE.md ~/.claude/CLAUDE.md
 ```
+
+> **Note:** If you already have a `~/.claude/CLAUDE.md`, merge the contents instead of overwriting.
 
 ## Usage
 
